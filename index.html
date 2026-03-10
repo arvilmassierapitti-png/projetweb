@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Arvil MASSIERA-PITTI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="#accueil">Accueil</a>
+        <a href="#profil">Profil & Compétences</a>
+        <a href="#parcours">Mon Parcours</a>
+        <a href="ensibs.html" class="active-link">Découvrir mon École</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="accueil" class="hero">
+        <h1>Arvil MASSIERA-PITTI</h1>
+        <p>Étudiant Ingénieur (PEI-A). Passionné par les ouvrages d'art et la construction de demain.</p>
+        <div style="display: flex; justify-content: center; gap: 15px;">
+            <a href="#parcours" class="btn">Voir mon CV</a>
+            <a href="#contact" class="btn btn-outline">Me contacter</a>
+        </div>
+    </section>
+
+    <section id="profil">
+        <h2 style="color: var(--primary-color); border-bottom: 2px solid var(--accent-color); padding-bottom: 10px; display: inline-block;">Mon Objectif</h2>
+        <p style="margin-top: 20px; font-size: 1.1rem; line-height: 1.6;">
+            Actuellement en pleine immersion dans ma formation à l'ENSIBS, mon ambition est claire : <strong>décrocher mon diplôme d'ingénieur en Génie Civil</strong>. 
+            <br><br>
+            Cette année, au-delà du tronc commun scientifique, j'ai choisi de m'investir pleinement dans l'<strong>option Génie Civil</strong>. Cette expérience m'a permis de confirmer ma passion pour la technicité des ouvrages et de commencer à forger mon regard d'ingénieur sur le terrain.
+        </p>
+
+        <div class="grid-container">
+            <div class="card" style="border-left-color: #10b981;">
+                <h3>Mes Atouts</h3>
+                <ul>
+                    <li>Créativité et innovation</li>
+                    <li>Prise d'initiative & Dynamisme</li>
+                    <li>Capacité d'adaptation</li>
+                </ul>
+            </div>
+            <div class="card" style="border-left-color: #f59e0b;">
+                <h3>Langues & Passions</h3>
+                <ul>
+                    <li><strong>Anglais :</strong> B2 | <strong>Russe :</strong> B1</li>
+                    <li>Callisthénie de haut niveau</li>
+                    <li>Jeu d'échecs (en club depuis 7 ans)</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="parcours">
+        <h2 style="color: var(--primary-color); margin-bottom: 20px;">Expériences & Formations</h2>
+        
+        <div class="card">
+            <span class="date-badge">Décembre 2025</span>
+            <h3>Eiffage Construction - Lorient</h3>
+            <p><strong>Découverte de chantier (Logements collectifs)</strong></p>
+            <p style="margin-top: 10px; font-size: 0.9rem;">Observation des méthodes de construction en gros œuvre, échanges avec les conducteurs de travaux, compréhension des enjeux de sécurité, de qualité et de planning liés aux conditions du terrain.</p>
+        </div>
+
+        <div class="card" style="margin-top: 20px;">
+            <span class="date-badge">Janvier - Février 2022</span>
+            <h3>B.R.A Architecture - Rennes</h3>
+            <p><strong>Stage d'observation</strong></p>
+            <p style="margin-top: 10px; font-size: 0.9rem;">Initiation à la modélisation 3D (Rhino 7). Participation à l'analyse d'un projet d'envergure : construction de tribunes pour le stade Louis II à Monaco.</p>
+        </div>
+
+        <div class="grid-container">
+            <div class="card" style="border-left-color: var(--primary-color);">
+                <span class="date-badge">2025 - En cours</span>
+                <h3>ENSIBS - Lorient</h3>
+                <p>Parcours des Ecoles d'Ingénieurs (PEI-A)</p>
+            </div>
+            <div class="card" style="border-left-color: var(--primary-color);">
+                <span class="date-badge">2025</span>
+                <h3>Lycée Jean Macé - Rennes</h3>
+                <p>Baccalauréat Général (Mention Bien)</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" style="text-align: center; margin-bottom: 100px;">
+        <h2>Vous voulez me contacter ?</h2>
+        <p style="margin: 20px 0;">N'hésitez pas à me contacter pour toute opportunité de stage ou projet.</p>
+        
+        <button id="btn-reveal" class="btn" onclick="revealContact()">Afficher mes coordonnées</button>
+        
+        <div id="contact-info" style="display: none; margin-top: 30px; background: white; padding: 20px; border-radius: 12px; box-shadow: var(--shadow); max-width: 400px; margin-left: auto; margin-right: auto;">
+            <p style="font-size: 1.2rem; font-weight: bold; color: var(--primary-color);">📞 06.50.25.31.78</p>
+            <p style="margin: 10px 0;"><a href="mailto:mucx7mister@gmail.com" style="color: var(--accent-color); font-weight: bold; text-decoration: none;">✉️ mucx7mister@gmail.com</a></p>
+            <p style="font-size: 0.9rem;">📍 10 rue de lanveur, Lorient 56100</p>
+        </div>
+
+        <script>
+            function revealContact() {
+                document.getElementById('contact-info').style.display = 'block';
+                document.getElementById('btn-reveal').style.display = 'none';
+            }
+        </script>
+    </section>
+
+    <footer>
+        <p>© 2026 - Arvil MASSIERA-PITTI | Portfolio réalisé de A à Z</p>
+    </footer>
+
+</body>
+</html>
